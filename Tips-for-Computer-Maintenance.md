@@ -1,0 +1,1 @@
+Whenever your computer running slower than usual routine, there is a serious issue which need maintenance.More at [computer maintenance checklist](https://www.samedaygeek.com/blog/42-computer-maintenance-checklist)
